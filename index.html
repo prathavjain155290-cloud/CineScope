@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CineScope – Movie Explorer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo">CineScope</a>
+    <nav>
+      <a href="#trending">Trending</a>
+      <a href="#movies">Movies</a>
+      <a href="#favourites">Favourites (<span id="favCount">0</span>)</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Find your next night in</h1>
+    <p>Search, filter and save the films you want to watch.</p>
+    <a href="#movies" class="btn">Browse movies</a>
+  </section>
+
+  <main>
+    <section id="trending">
+      <h2>Trending now</h2>
+      <div id="trendingList" class="row"></div>
+    </section>
+
+    <section id="movies">
+      <h2>All movies</h2>
+      <div class="controls">
+        <input type="search" id="search" placeholder="Search by name" aria-label="Search by name">
+        <select id="genre" aria-label="Filter by genre">
+          <option value="All">All genres</option>
+        </select>
+        <button id="reset" class="btn">Reset</button>
+      </div>
+      <div id="movieList" class="grid"></div>
+    </section>
+
+    <section id="favourites">
+      <h2>Your favourites</h2>
+      <div id="favList" class="grid"></div>
+    </section>
+  </main>
+
+  <dialog id="popup">
+    <button id="close" aria-label="Close">✕</button>
+    <img id="popImg" alt="">
+    <div class="pop-info">
+      <h3 id="popTitle"></h3>
+      <p id="popMeta"></p>
+      <p id="popText"></p>
+      <button id="popFav" class="btn"></button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
